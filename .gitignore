@@ -36,6 +36,6 @@ Thumbs.db
 *.ovf
 *.iso
 
-# Local editor settings
+# Editor settings
 .vscode/
 .idea/
